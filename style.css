@@ -1,15 +1,15 @@
 @import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap");
 
 :root {
-    color-scheme: dark;
-    --paper: #0b0c0f;
-    --paper-deep: #111317;
-    --ink: #f0eee9;
-    --muted: #a19da4;
-    --accent: #d3b47e;
-    --accent-dark: #b3935f;
-    --line: #292a30;
-    --white: #17191e;
+    color-scheme: light;
+    --paper: #d0cfc6;
+    --paper-deep: #c8c7be;
+    --ink: #24251f;
+    --muted: #62645b;
+    --accent: #b08a55;
+    --accent-dark: #967443;
+    --line: #aaa99f;
+    --white: #dbdad1;
     --heading-font: "Manrope", "Segoe UI", sans-serif;
     --body-font: "DM Sans", "Segoe UI", sans-serif;
 }
@@ -68,13 +68,14 @@ a:focus-visible {
     top: 0;
     z-index: 10;
     border-bottom: 1px solid rgb(255 255 255 / 7%);
-    background: rgb(11 12 15 / 92%);
+    background: rgb(208 207 198 / 92%);
+    border-bottom-color: rgb(23 25 31 / 12%);
     backdrop-filter: blur(14px);
 }
 
 .navigation {
     display: flex;
-    min-height: 78px;
+    min-height: 84px;
     align-items: center;
     justify-content: space-between;
     gap: 28px;
@@ -140,9 +141,9 @@ a:focus-visible {
     min-height: 39px;
     gap: 9px;
     padding: 0 15px;
-    border: 1px solid #49433a;
+    border: 1px solid rgb(36 37 31 / 18%);
     border-radius: 999px;
-    color: var(--accent);
+    color: var(--ink);
     font-weight: 600;
 }
 
@@ -150,7 +151,7 @@ a:focus-visible {
     position: relative;
     display: grid;
     overflow: hidden;
-    min-height: 650px;
+    min-height: 680px;
     grid-template-columns: 1.4fr 0.8fr;
     align-items: center;
     gap: 88px;
@@ -206,7 +207,7 @@ h1 {
     max-width: 650px;
     margin-bottom: 24px;
     font-size: clamp(44px, 5.4vw, 72px);
-    font-weight: 600;
+    font-weight: 500;
     line-height: 1.1;
 }
 
@@ -248,8 +249,8 @@ h1 span,
 }
 
 .button-primary {
-    background: var(--accent);
-    color: var(--white);
+    background: var(--ink);
+    color: #f7f6ef;
 }
 
 .button-primary:hover {
@@ -295,10 +296,10 @@ h1 span,
     justify-self: center;
     padding: 27px 29px 21px;
     border: 1px solid var(--line);
-    border-radius: 18px;
+    border-radius: 14px;
     background: var(--white);
-    box-shadow: 0 24px 70px rgb(0 0 0 / 28%);
-    transform: rotate(1.5deg);
+    box-shadow: 0 28px 70px rgb(40 40 34 / 12%);
+    transform: rotate(1deg);
 }
 
 .profile-card-top {
@@ -326,7 +327,7 @@ h1 span,
     width: 70px;
     height: 70px;
     margin-bottom: 17px;
-    border: 3px solid #353038;
+    border: 3px solid var(--line);
     border-radius: 50%;
     object-fit: cover;
 }
@@ -406,8 +407,8 @@ h1 span,
 }
 
 .section-space {
-    padding-top: 105px;
-    padding-bottom: 105px;
+    padding-top: 112px;
+    padding-bottom: 112px;
 }
 
 .about-section {
@@ -519,9 +520,9 @@ h1 span,
     align-items: center;
     min-height: 25px;
     padding: 2px 9px;
-    border: 1px solid #38343a;
+    border: 1px solid var(--line);
     border-radius: 20px;
-    color: #c1a779;
+    color: #7f653d;
     font-size: 10px;
     font-weight: 600;
 }
@@ -540,14 +541,14 @@ h1 span,
 .project-card {
     overflow: hidden;
     border: 1px solid var(--line);
-    border-radius: 18px;
+    border-radius: 14px;
     background: var(--white);
     transition: transform 200ms ease, box-shadow 200ms ease;
 }
 
 .project-card:hover {
     transform: translateY(-4px);
-    box-shadow: 0 18px 48px rgb(0 0 0 / 30%);
+    box-shadow: 0 20px 50px rgb(40 40 34 / 13%);
 }
 
 .project-art {
@@ -802,7 +803,7 @@ h1 span,
 .project-meta {
     justify-content: space-between;
     margin-bottom: 11px;
-    color: #928e95;
+    color: var(--muted);
     font-size: 10px;
     font-weight: 600;
     letter-spacing: 0.06em;
@@ -858,8 +859,9 @@ h1 span,
     gap: 35px;
     overflow: hidden;
     padding: 48px 58px;
-    border-radius: 18px;
-    background: #171512;
+    border: 1px solid rgb(36 37 31 / 10%);
+    border-radius: 14px;
+    background: var(--paper-deep);
     color: var(--ink);
 }
 
@@ -883,7 +885,7 @@ h1 span,
 
 .contact-copy {
     margin: 15px 0 0;
-    color: #aaa39a;
+    color: var(--muted);
     font-size: 13px;
 }
 
@@ -891,19 +893,19 @@ h1 span,
     position: relative;
     z-index: 1;
     flex-shrink: 0;
-    background: var(--accent);
-    color: var(--paper);
+    background: var(--ink);
+    color: #f7f6ef;
 }
 
 .button-light:hover {
-    background: #e0c596;
+    background: var(--accent-dark);
 }
 
 .contact-decoration {
     position: absolute;
     right: 112px;
     bottom: -96px;
-    color: rgb(255 255 255 / 4%);
+    color: rgb(23 25 31 / 4%);
     font-family: Georgia, serif;
     font-size: 310px;
     font-weight: 700;
@@ -934,7 +936,7 @@ h1 span,
 
 .footer-content p {
     margin: 0;
-    color: #8d8990;
+    color: var(--muted);
     font-size: 11px;
 }
 
